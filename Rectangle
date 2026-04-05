@@ -1,0 +1,50 @@
+public class Rectangle {
+
+    private double width;
+    private double height;
+
+    // Default constructor
+    public Rectangle() {
+        width = 1.0;
+        height = 1.0;
+    }
+
+    // Parameterized constructor
+    public Rectangle(double width, double height) {
+        this.width = width;
+        this.height = height;
+    }
+
+    // Getter and Setter for width
+    public double getWidth() {
+        return width;
+    }
+
+    public void setWidth(double width) {
+        this.width = width;
+    }
+
+    // Getter and Setter for height
+    public double getHeight() {
+        return height;
+    }
+
+    public void setHeight(double height) {
+        this.height = height;
+    }
+
+    // Method to find area
+    public double findArea() {
+        return width * height;
+    }
+
+    // Method to find perimeter
+    public double findPerimeter() {
+        return 2 * (width + height);
+    }
+
+    // toString method
+    public String toString() {
+        return "Width: " + width + "\nHeight: " + height;
+    }
+}
